@@ -2,7 +2,7 @@
 
 Wolfram Language (Mathematica) code to compute the **Gauss–Kronecker curvature K**, the **mean principal sectional curvature K_M** and the **mean curvature H** of an implicit solid `g(x,y,z,w) = c` in R⁴, and to draw the solid with the curvature as a **fifth coordinate** (projected R⁵ → R⁴ → R³) and colored by its value.
 
-Companion code of the SoftwareX article *[[title]]* ([[article DOI]]). Archived release: [[ZENODO-DOI]]. License: MIT.
+Companion code of the SoftwareX article *Curv4D: A Mathematica package for the symbolic computation and visualization of curvatures of implicit solids in $\mathbb{R}^4$* ([[article DOI]]). Archived release: [10.5281/zenodo.25148414]. License: MIT.
 
 ## Requirements
 
