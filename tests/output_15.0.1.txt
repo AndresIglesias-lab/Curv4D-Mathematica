@@ -1,0 +1,66 @@
+Out[597]= "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)"
+
+During evaluation of In[597]:= RegionGaussianCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionGaussianCurvature[ImplicitRegion[x^2+y^2+z^2+w^2==1,{x,y,z,w}],{1,0,0,0}].
+
+During evaluation of In[597]:= RegionMeanCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMeanCurvature[ImplicitRegion[x^2+y^2+z^2+w^2==1,{x,y,z,w}],{1,0,0,0}].
+
+During evaluation of In[597]:= RegionMinCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMinCurvature[ImplicitRegion[x^2+y^2+z^2+w^2==1,{x,y,z,w}],{1,0,0,0}].
+
+During evaluation of In[597]:= RegionMaxCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMaxCurvature[ImplicitRegion[x^2+y^2+z^2+w^2==1,{x,y,z,w}],{1,0,0,0}].
+
+Out[599]= {RegionGaussianCurvature[
+  ImplicitRegion[x^2 + y^2 + z^2 + w^2 == 1, {x, y, z, w}], {1, 0, 0, 
+   0}], RegionMeanCurvature[
+  ImplicitRegion[x^2 + y^2 + z^2 + w^2 == 1, {x, y, z, w}], {1, 0, 0, 
+   0}], RegionMinCurvature[
+  ImplicitRegion[x^2 + y^2 + z^2 + w^2 == 1, {x, y, z, w}], {1, 0, 0, 
+   0}], RegionMaxCurvature[
+  ImplicitRegion[x^2 + y^2 + z^2 + w^2 == 1, {x, y, z, w}], {1, 0, 0, 
+   0}]}
+
+During evaluation of In[597]:= RegionGaussianCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionGaussianCurvature[ImplicitRegion[x^4+y^4+z^4+w^4==1,{x,y,z,w}],{0.50000000000000000000,0.50000000000000000000,0.50000000000000000000,0.94941446105797088985}].
+
+During evaluation of In[597]:= RegionMeanCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMeanCurvature[ImplicitRegion[x^4+y^4+z^4+w^4==1,{x,y,z,w}],{0.50000000000000000000,0.50000000000000000000,0.50000000000000000000,0.94941446105797088985}].
+
+During evaluation of In[597]:= RegionMinCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMinCurvature[ImplicitRegion[x^4+y^4+z^4+w^4==1,{x,y,z,w}],{0.50000000000000000000,0.50000000000000000000,0.50000000000000000000,0.94941446105797088985}].
+
+During evaluation of In[597]:= RegionMaxCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMaxCurvature[ImplicitRegion[x^4+y^4+z^4+w^4==1,{x,y,z,w}],{0.50000000000000000000,0.50000000000000000000,0.50000000000000000000,0.94941446105797088985}].
+
+Out[602]= {RegionGaussianCurvature[
+  ImplicitRegion[
+   x^4 + y^4 + z^4 + w^4 == 1, {x, y, z, w}], {0.50000000000000000000,
+    0.50000000000000000000, 0.50000000000000000000, 
+   0.94941446105797088985}], 
+ RegionMeanCurvature[
+  ImplicitRegion[
+   x^4 + y^4 + z^4 + w^4 == 1, {x, y, z, w}], {0.50000000000000000000,
+    0.50000000000000000000, 0.50000000000000000000, 
+   0.94941446105797088985}], 
+ RegionMinCurvature[
+  ImplicitRegion[
+   x^4 + y^4 + z^4 + w^4 == 1, {x, y, z, w}], {0.50000000000000000000,
+    0.50000000000000000000, 0.50000000000000000000, 
+   0.94941446105797088985}], 
+ RegionMaxCurvature[
+  ImplicitRegion[
+   x^4 + y^4 + z^4 + w^4 == 1, {x, y, z, w}], {0.50000000000000000000,
+    0.50000000000000000000, 0.50000000000000000000, 
+   0.94941446105797088985}]}
+
+During evaluation of In[597]:= RegionGaussianCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionGaussianCurvature[ImplicitRegion[x^2+y^2+z^2==1,{x,y,z,w}],{3/5,4/5,0,3/10}].
+
+During evaluation of In[597]:= RegionMeanCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMeanCurvature[ImplicitRegion[x^2+y^2+z^2==1,{x,y,z,w}],{3/5,4/5,0,3/10}].
+
+During evaluation of In[597]:= RegionMinCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMinCurvature[ImplicitRegion[x^2+y^2+z^2==1,{x,y,z,w}],{3/5,4/5,0,3/10}].
+
+During evaluation of In[597]:= RegionMaxCurvature::rdim3: A region with embedding dimension 3 is expected at position 1 in RegionMaxCurvature[ImplicitRegion[x^2+y^2+z^2==1,{x,y,z,w}],{3/5,4/5,0,3/10}].
+
+Out[604]= {RegionGaussianCurvature[
+  ImplicitRegion[x^2 + y^2 + z^2 == 1, {x, y, z, w}], {3/5, 4/5, 0, 3/
+   10}], RegionMeanCurvature[
+  ImplicitRegion[x^2 + y^2 + z^2 == 1, {x, y, z, w}], {3/5, 4/5, 0, 3/
+   10}], RegionMinCurvature[
+  ImplicitRegion[x^2 + y^2 + z^2 == 1, {x, y, z, w}], {3/5, 4/5, 0, 3/
+   10}], RegionMaxCurvature[
+  ImplicitRegion[x^2 + y^2 + z^2 == 1, {x, y, z, w}], {3/5, 4/5, 0, 3/
+   10}]}

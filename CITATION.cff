@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article (preferred-citation) and, for the code itself, this record."
+title: "Curv4D: curvatures of implicit solids in R^4 and their visualization in Mathematica"
+type: software
+version: "[[VERSION, e.g. 1.0.0]]"
+date-released: "[[YYYY-MM-DD]]"
+license: MIT
+repository-code: "https://[[REPO-URL]]"
+doi: "[[ZENODO-DOI]]"
+authors:
+  - family-names: "Aldana-Yarlequé"
+    given-names: "Cristhian N."
+    orcid: "https://orcid.org/0000-0002-6890-5370"
+  - family-names: "Iglesias-Prieto"
+    given-names: "Andrés"
+    orcid: "https://orcid.org/0000-0002-0862-0533"
+  - family-names: "Ipanaqué-Chero"
+    given-names: "Robert"
+    orcid: "https://orcid.org/0000-0002-3873-6780"
+preferred-citation:
+  type: article
+  title: "Curv4D: A Mathematica package for the symbolic computation and visualization of curvatures of implicit solids in R^4"
+  journal: "SoftwareX"
+  year: 2026
+  authors:
+    - family-names: "Aldana-Yarlequé"
+      given-names: "Cristhian N."
+    - family-names: "Saavedra-Navarro"
+      given-names: "Yesenia"
+    - family-names: "Moncada-Sosa"
+      given-names: "Wilmer E."
+    - family-names: "Oballe-Neyra"
+      given-names: "Carlos E."
+    - family-names: "Ipanaqué-Chero"
+      given-names: "Robert"
+    - family-names: "Iglesias-Prieto"
+      given-names: "Andrés"
+  doi: "[[ARTICLE-DOI]]"
+references:
+  - type: article
+    authors:
+      - family-names: "Goldman"
+        given-names: "Ron"
+    title: "Curvature formulas for implicit curves and surfaces"
+    journal: "Computer Aided Geometric Design"
+    volume: 22
+    start: 632
+    end: 658
+    year: 2005
+    doi: "10.1016/j.cagd.2005.06.005"
